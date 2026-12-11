@@ -3,6 +3,8 @@
 A 3D **point-cloud Christmas tree** that builds itself step by step, then lets you orbit around it with the mouse.
 Written in pure Python with **NumPy** (math + software renderer) and **pygame** . No OpenGL, no 3D engine.
 
+<img width="621" height="1064" alt="View recent photos" src="https://github.com/user-attachments/assets/d171ae23-ed2b-4661-ad4e-fb17e2dd15cf" />
+
 
 ## ✨ Features
 
